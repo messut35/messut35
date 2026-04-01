@@ -1,4 +1,5 @@
 # Hi, I'm Masud 👋
+Production-focused backend infrastructure engineer building secure self-hosted Node.js & Web3 payment systems.
 
 Builder of Web3indo — production-grade crypto payment infrastructure for Node.js & Web3 applications.
 
@@ -32,6 +33,7 @@ Includes:
 Repository:
 
 https://github.com/messut35/secure-nodejs-vps-architecture
+![Architecture Diagram](https://raw.githubusercontent.com/messut35/secure-nodejs-vps-architecture/main/secure-nodejs-vps-architecture-diagram.png)
 
 
 ## 🧠 Current Focus
