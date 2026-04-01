@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi, I'm Masud 👋
 
-<!--
-**messut35/messut35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder of Web3indo — production-grade crypto payment infrastructure for Node.js & Web3 applications.
 
-Here are some ideas to get you started:
+I design and operate secure self-hosted backend infrastructure with focus on:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- hardened VPS deployments
+- WireGuard admin-plane isolation
+- Node.js production backend systems
+- PostgreSQL infrastructure
+- Grafana + Loki monitoring pipelines
+- Ethereum RPC integrations
+- crypto payment backend architecture
+
+
+## 🚀 Featured Infrastructure Project
+
+### Secure Node.js VPS Architecture (Production Blueprint)
+
+Production-grade hardened VPS environment designed for Node.js & Web3 backend deployments.
+
+Includes:
+
+- WireGuard private admin-plane (10.77.0.0/24)
+- Cloudflare origin protection
+- Nginx reverse proxy segmentation
+- auditd security monitoring
+- promtail → Loki → Grafana pipeline
+- Telegram alert routing
+- localhost-only PostgreSQL + Redis exposure model
+
+Repository:
+
+https://github.com/messut35/secure-nodejs-vps-architecture
+
+
+## 🧠 Current Focus
+
+Building infrastructure for:
+
+- crypto payment APIs
+- webhook-based transaction detection
+- automated treasury sweep services
+- self-hosted backend security architecture
+
+
+## 🔧 Stack
+
+Node.js  
+PostgreSQL  
+Express  
+WireGuard  
+Grafana  
+Loki  
+Cloudflare  
+Ethereum RPC  
+
+
+## 🌍 Project
+
+Web3indo
+
+https://web3indo.com
+
+
+## 📬 Contact
+
+Open to collaboration on:
+
+Node.js backend infrastructure  
+Web3 payment integrations  
+secure VPS deployment architecture
